@@ -80,3 +80,17 @@ Exercises use the following difficulty ratings:
 5. Open `100_Python_Exercises_Practice.ipynb` to solve the 100 exercises.
 6. Run the setup cell in each notebook when required.
 
+## Recommended Learning Order
+
+1. Start with **Python_Guide.ipynb**.
+2. Complete the practice tasks in each section.
+3. Use the official Python documentation when you need clarification.
+4. Work through **100_Python_Exercises_Practice.ipynb**.
+5. Revisit difficult topics and attempt exercises without looking at previous solutions.
+
+## Requirements
+
+- Python 3
+- Jupyter Notebook or JupyterLab
+- No third-party Python packages are required for the exercises
+
