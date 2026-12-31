@@ -94,3 +94,10 @@ Exercises use the following difficulty ratings:
 - Jupyter Notebook or JupyterLab
 - No third-party Python packages are required for the exercises
 
+## Contributing
+
+Suggestions, corrections, additional exercises, and improvements are welcome. Contributors should keep examples clear, beginner-friendly, and focused on core Python concepts.
+
+## License
+
+Add a license here if you want others to use, modify, or distribute the repository.
